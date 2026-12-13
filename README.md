@@ -1,8 +1,8 @@
 # Tidebreak Pier — One Day, One Line
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--fishing--game-blue)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![prize pot](https://img.shields.io/badge/pot-%24100-gold)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![deadline](https://img.shields.io/badge/deadline-14%20Dec%202026%2019%3A00%20WIB-green)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/akbar9696/tidebreak-pier-fishing/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/akbar9696/tidebreak-pier-fishing/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 Entry for the make.fun bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
 
